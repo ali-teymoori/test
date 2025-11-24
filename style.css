@@ -1,0 +1,43 @@
+h2{
+    width: 130px;
+    text-align: center;
+    border: 2px solid green;
+    border-radius: ;
+    -webkit-border-radius:;
+    -moz-border-radius:;
+    -ms-border-radius:;
+    -o-border-radius:;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    text-align: center;
+    margin: 4px;
+    height: 45px;
+    min-width: 80px;
+    font-size: 2rem;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+h2{
+  min-height:30px;
+}
+input:focus::placeholder {
+  
+    color: rgb(236, 79, 79);
+  opacity: .2;
+    font-size: 1rem;
+
+}
+input::placeholder{
+ color: gray;
+  opacity: .8;
+}
